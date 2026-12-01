@@ -64,9 +64,4 @@ function formatar(valor) {
 return 'R$ ' + valor.toFixed(2).replace('.', ',')
 }
 
-let cpf = "123.321.100-54"
-let digitos = cpf.repleaceAll(".", "").repleace("-", "")
-let dv = cpf.split("-")[1]
-console.log(digitos) //12332110054
-console.log(dv) //54
 
